@@ -10,6 +10,7 @@ När man är inloggad ska man kunna göra beställningar, ta bort beställningar
 * Login-sida
 * Beställningssida
 * Faktura-sida.
+* Inloggad, profilsida (edit)
 # Funktionalitet
 # Arkitektur
 Följer MVC-strukturen
