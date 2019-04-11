@@ -16,4 +16,4 @@ När man är inloggad ska man kunna göra beställningar, ta bort beställningar
 Följer MVC-strukturen
 # Databas
 Bild kommer----------------
-
+![ER-diagram](https://scontent-arn2-1.xx.fbcdn.net/v/t1.15752-9/55927887_651415128626421_6072368356726407168_n.jpg?_nc_cat=109&_nc_ht=scontent-arn2-1.xx&oh=2bc6b9b4db3ab0dd0442f878cdf9d0b9&oe=5D487014)
