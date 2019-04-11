@@ -15,3 +15,13 @@ Det var svårt att fixa många-till-många relationen mellan pizzor och fakturor
 Jag håller på att lösa det just nu, genom att tänka bättre än innan 👍 🥇 💯
 ### Vad ska jag göra nästa gång?
 Jag ska göra så att man kan ta bort saker från kundvagnen samt inspektera sina fakturor.
+
+# 2019-04-11
+### Vad har jag gjort idag?
+Jag har gjort så att man kan ses sina fakturor, fixat en meny-sida, en info-sida och gjort så att man kan logga ut från sidan.
+### Vad var svårt?
+Det var svårt att skriva ut både nyckel och värde ur en hash, jag kunde heller inte se förändringar i min sida när jag uppdaterade min CSS-fil vilket var lite jobbigt.
+### Hur har jag löst det?
+Daniel Berg hjälpte mig med att skriva ut både nyckel och värde ur en hash med hjälp av en each-loop och på så sätt löste jag problemet. Gabriel Stark berättade för mig att man kunde använda kommandot ctrl + f5 för att google chrome tydligen sparade css-filen som en cookie.
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag göra så att man kan ta bort saker från kundvagnen, samt färdigställa ER och sekvensdiagram.
