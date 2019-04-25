@@ -14,7 +14,7 @@ Det var svårt att fixa många-till-många relationen mellan pizzor och fakturor
 ### Hur har jag löst det?
 Jag håller på att lösa det just nu, genom att tänka bättre än innan 👍 🥇 💯
 ### Vad ska jag göra nästa gång?
-Jag ska göra så att man kan ta bort saker från kundvagnen samt inspektera sina fakturor.
+Jag ska göra så att man kan inspektera sina fakturor.
 
 # 2019-04-11
 ### Vad har jag gjort idag?
