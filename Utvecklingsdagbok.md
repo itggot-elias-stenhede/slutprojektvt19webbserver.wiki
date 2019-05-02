@@ -35,3 +35,13 @@ Det svåraste just nu är att veta vad jag ska göra, alltså om jag behöver g�
 Jag löste lite små problem jag hittade.
 ### Vad ska jag göra nästa gång?
 Jag ska försöka ta reda på om jag är färdig eller inte. :)
+
+# 2019-05-02
+### Vad har jag gjort idag?
+Jag har inte gjort något alls förutom att spela in en liten film på sidan.
+### Vad var svårt?
+Inget var svårt.
+### Hur har jag löst det?
+---
+### Vad ska jag göra nästa gång?
+Jag ska dokumentera funktionerna.
